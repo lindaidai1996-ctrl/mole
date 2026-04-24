@@ -1,0 +1,18 @@
+{
+  "name": "mole",
+  "description": "摸了么 — Claude Code 摸鱼时间统计，自动记录每次等待 Claude 回答的时长，支持按天/周查看统计",
+  "version": "1.0.0",
+  "author": {
+    "name": "lindaidai1996-ctrl"
+  },
+  "homepage": "https://github.com/lindaidai1996-ctrl/mole",
+  "repository": "https://github.com/lindaidai1996-ctrl/mole",
+  "license": "MIT",
+  "keywords": [
+    "productivity",
+    "time-tracking",
+    "statistics",
+    "waiting-time",
+    "摸鱼"
+  ]
+}
